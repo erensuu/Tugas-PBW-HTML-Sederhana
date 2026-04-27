@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - Nere Photography</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(180deg, #87CEEB 0%, #E0F2F7 100%);
+            min-height: 100vh; 
+            color: #f4f4f4;
+            text-align: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+        h1{
+            color: #004080;
+            text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.5);
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+        .intro-text{
+            color: #333333;
+            margin-top: 0;
+            margin-bottom: 30px;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 30px;
+        }
+        .gallery img {
+            width: 100%;
+            height: 250px; 
+            object-fit: cover;
+            border: 8px solid white;
+            border-radius: 3px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        .gallery img:hover {
+            transform: scale(1.05); 
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <p style="color: #333333;">Galeri Fotografi Saya</p>
+        <h1 style="color: #003366;">Halo, nama saya Nere</h1>
+        <p style="color: #003366;">Selamat datang di galeri digital saya. Enjoyy!</p>
+
+        <div class="gallery">
+            <img src="ijen2.JPG" alt="Karya 1">
+            <img src="ijen3.JPG" alt="Karya 2">
+            <img src="ijen4.JPG" alt="Karya 3">
+            <img src="ijen5.JPG" alt="Karya 4">
+            <img src="pm1.JPG" alt="Karya 5">
+            <img src="pm3.JPG" alt="Karya 6">
+            <img src="pm4.JPG" alt="Karya 7">
+            <img src="pm5.JPG" alt="Karya 8">
+            <img src="pm6.JPG" alt="Karya 9">
+        </div>
+    </div>
+
+</body>
+</html>
